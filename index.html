@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Solar System — Interactive Canvas</title>
+<meta name="description" content="Interactive solar system built with plain HTML, CSS and JavaScript. No frameworks, no build step." />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <h1>Solar System</h1>
+  <p class="tagline">Eight planets, one sun — drag to orbit the camera, click a planet for details.</p>
+</header>
+
+<main id="scene-wrap" role="region" aria-label="Interactive solar system scene">
+  <canvas id="scene" width="1200" height="800" aria-label="Animated solar system showing the Sun and eight planets on orbits. Click a planet to view details."></canvas>
+  <noscript>
+    <p class="noscript-note">JavaScript is disabled — this site needs JavaScript for its animated scene. The static content below still describes the solar system.</p>
+    <ul class="static-planets">
+      <li>Mercury</li><li>Venus</li><li>Earth</li><li>Mars</li>
+      <li>Jupiter</li><li>Saturn</li><li>Uranus</li><li>Neptune</li>
+    </ul>
+  </noscript>
+  <div class="not-to-scale" aria-hidden="true">Not to scale</div>
+
+  <!-- Info panel: populated by JavaScript when a planet is clicked -->
+  <aside id="info-panel" class="info-panel" role="dialog" aria-labelledby="info-title" hidden>
+    <button id="info-close" type="button" aria-label="Close info panel">×</button>
+    <h2 id="info-title">Planet</h2>
+    <dl class="info-list">
+      <div><dt>Diameter</dt><dd id="info-diameter">—</dd></div>
+      <div><dt>Moons</dt><dd id="info-moons">—</dd></div>
+      <div><dt>Orbital period</dt><dd id="info-period">—</dd></div>
+      <div><dt>Mean distance from Sun</dt><dd id="info-distance">—</dd></div>
+    </dl>
+    <p class="info-note">Values are approximate (rounded) and may vary by source.</p>
+  </aside>
+
+  <!-- Controls: labels, pause/play, speed slider, reset -->
+  <div id="controls" class="controls" role="group" aria-label="Scene controls">
+    <button id="toggle-labels" type="button" aria-pressed="true">Labels: on</button>
+    <button id="toggle-pause" type="button" aria-pressed="false">Pause</button>
+    <label class="speed-control" for="speed-slider">Speed <span id="speed-value">1.0×</span></label>
+    <input id="speed-slider" type="range" min="0.1" max="10" step="0.1" value="1" />
+    <button id="reset-view" type="button">Reset view</button>
+  </div>
+</main>
+
+<!-- Credits: fixed corner badge + footer line -->
+<a class="local-badge" href="#scene-wrap" aria-label="Made by Inkling 2 Mini, running locally">Made by Inkling 2 Mini · 100% local AI</a>
+<footer id="site-footer" class="site-footer">
+  <p>This website was generated entirely by Inkling 2 Mini running locally on a consumer PC — no cloud, no external AI services.</p>
+</footer>
+
+<script src="js/data.js" defer></script>
+<script src="js/scene-core.js" defer></script>
+<script src="js/scene-draw.js" defer></script>
+<script src="js/scene-input.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
