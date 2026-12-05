@@ -4,6 +4,8 @@
 
 **[▶ Live demo](https://solar-system-roan-beta.vercel.app)** · **[📊 Benchmark (EN)](BENCHMARK.md)** · **[📊 Benchmark (IT)](BENCHMARK.it.md)**
 
+**📝 Article:** [Will the future of AI be 100% local?](https://lorenzoreali.it/en/blog/local-ai) · [Versione italiana](https://lorenzoreali.it/blog/ia-locale) · Author: [Lorenzo Reali](https://lorenzoreali.it/)
+
 An interactive solar system website: animated orbits, clickable planets with real data, pan and zoom, and a mobile-friendly layout.
 **Every line of the website's code was written by [Inkling 2 Mini](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF), running entirely offline on a consumer PC.** No cloud model, no API, no external AI service.
 
@@ -59,6 +61,8 @@ js/main.js          starts everything up
 [🇬🇧 English](#-solar-system-built-by-a-100-local-ai)
 
 **[▶ Demo online](https://solar-system-roan-beta.vercel.app)** · **[📊 Benchmark (IT)](BENCHMARK.it.md)** · **[📊 Benchmark (EN)](BENCHMARK.md)**
+
+**📝 Articolo:** [Il futuro dell'AI sarà 100% in locale?](https://lorenzoreali.it/blog/ia-locale) · [English version](https://lorenzoreali.it/en/blog/local-ai) · Autore: [Lorenzo Reali](https://lorenzoreali.it/)
 
 Un sito interattivo sul sistema solare: orbite animate, pianeti cliccabili con dati reali, spostamento e zoom, layout adatto al mobile.
 **Ogni riga del codice del sito è stata scritta da Inkling 2 Mini, che gira interamente offline su un PC consumer.** Nessun modello cloud, nessuna API, nessun servizio di IA esterno.
